@@ -3,7 +3,7 @@
 Demonstration marketplace of handmade products (ceramics, textile, woodwork, jewelry, candles).
 Final project for the course "Introduction to Web Design" — NKU "Manash Kozybayev North Kazakhstan University", International Campus.
 
-**Live site (Vercel):** https://YOUR-PROJECT.vercel.app  <!-- replace after deployment -->
+**Live site (Vercel):** https://craftmarket-weld.vercel.app  <!-- replace after deployment -->
 
 ## Purpose
 Show how a small online shop interface can be built with semantic HTML, a Tailwind-based visual system, responsive layouts and React state. There is no backend and no real payment: all data lives in a typed TypeScript array.
@@ -23,7 +23,7 @@ Next.js 15 (App Router), React 19, TypeScript, Tailwind CSS 4, CSS custom proper
 
 ## Local installation
 ```bash
-git clone https://github.com/YOUR-USERNAME/craftmarket.git
+git clone https://github.com/hamitbejbars-dot/craftmarket.git
 cd craftmarket
 npm install
 npm run dev      # http://localhost:3000

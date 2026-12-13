@@ -14,7 +14,7 @@ export default function Footer() {
         <div className="text-sm text-white/75">
           <p className="font-semibold text-white">Project</p>
           <p className="mt-2">Author: Байканов Санжар</p>
-          <p><a href="https://github.com/" target="_blank" rel="noreferrer">GitHub repository</a></p>
+          <p><a href="https://github.com/hamitbejbars-dot/craftmarket" target="_blank" rel="noreferrer">GitHub repository</a></p>
         </div>
       </div>
       <p className="border-t border-white/15 py-4 text-center text-xs text-white/60">© 2026 CraftMarket — student project, NKU International Campus</p>
