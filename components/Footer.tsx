@@ -9,11 +9,11 @@ export default function Footer() {
         <address className="text-sm not-italic text-white/75">
           <p className="font-semibold text-white">Contacts</p>
           <p className="mt-2">Petropavlovsk, Kazakhstan</p>
-          <p><a href="mailto:hello@craftmarket.example">hello@craftmarket.example</a></p>
+          <p><a href="mailto:sanzarbajkanov952@gmail.com">sanzarbajkanov952@gmail.com</a></p>
         </address>
         <div className="text-sm text-white/75">
           <p className="font-semibold text-white">Project</p>
-          <p className="mt-2">Author: Байканов Санжар</p>
+          <p className="mt-2">Author: Baikanov Sanzhar</p>
           <p><a href="https://github.com/hamitbejbars-dot/craftmarket" target="_blank" rel="noreferrer">GitHub repository</a></p>
         </div>
       </div>

@@ -40,4 +40,4 @@ scripts/     gen-images.mjs — generates the illustrations
 ```
 
 ## Author
-Байканов Санжар Тимурович, group ISUUS-25-1
+Baikanov Sanzhar Timurovich, group ISUUS-25-1
